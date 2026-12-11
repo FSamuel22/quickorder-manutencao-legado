@@ -1,0 +1,7 @@
+Histórico de commits criado durante o desenvolvimento:
+9e37e9d validacao: registra execucao dos cenarios corrigidos
+821191b correcao: valida entradas e aplica maior desconto
+41e5791 testes: define cenarios de negocio e regressao
+0945e0c diagnostico: transcreve legado e registra linha de base
+
+O histórico completo está preservado no diretório .git do projeto compactado.

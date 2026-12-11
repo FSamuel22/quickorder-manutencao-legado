@@ -34,3 +34,11 @@ O projeto usa Vitest 2.1.9. Os testes estão em `tests/pedidos.test.js`.
 
 ## Observação sobre a linha de base
 O professor incluiu o código legado no PDF, mas não forneceu a configuração do Vitest nem os testes iniciais mencionados no roteiro. Por isso, o código original foi transcrito e a linha de base foi verificada com o test runner nativo do Node.js (`node --test`); os testes de entrega permanecem escritos para Vitest.
+
+## Verificação adicional (Node.js nativo)
+Neste ambiente de preparação, a instalação do Vitest não foi concluída por limitação de acesso/tempo ao registro npm. Para reproduzir as evidências sem dependência externa:
+```bash
+node --test tests/baseline.test.mjs
+node --test tests/validacao.test.mjs
+```
+A primeira saída histórica, obtida com o código legado antes da correção, está em `evidencias/linha-de-base.txt`. A execução após a manutenção está em `evidencias/apos-manutencao.txt`.
