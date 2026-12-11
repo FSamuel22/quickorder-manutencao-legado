@@ -1,0 +1,21 @@
+COMO PUBLICAR O PROJETO NO GITHUB
+
+1. Extraia o ZIP mantendo a pasta .git (ela preserva os commits do trabalho).
+2. Abra o terminal dentro da pasta quickorder-manutencao.
+3. Crie um repositório vazio no GitHub, sem README, licença ou .gitignore inicial.
+4. Execute os comandos abaixo, substituindo a URL pela URL real do seu repositório:
+
+   git remote add origin https://github.com/SEU_USUARIO/SEU_REPOSITORIO.git
+   git push -u origin master
+
+5. Abra o repositório no navegador e confirme que src, tests, docs, evidencias e README estão visíveis.
+6. Copie a URL pública e insira no campo “Repositório” da capa do relatório PDF.
+7. Se o professor precisar de acesso a um repositório privado, adicione a conta dele como colaborador.
+
+Para instalar e executar:
+   npm install
+   npm test
+
+Se estiver sem acesso ao npm, os testes alternativos nativos do Node.js podem ser executados com:
+   node --test tests/baseline.test.mjs
+   node --test tests/validacao.test.mjs
