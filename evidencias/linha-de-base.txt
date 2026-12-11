@@ -1,0 +1,85 @@
+TAP version 13
+# Subtest: baseline: pedido comum válido preserva total
+ok 1 - baseline: pedido comum válido preserva total
+  ---
+  duration_ms: 1.802197
+  type: 'test'
+  ...
+# Subtest: baseline: premium com BLACK20 não acumula descontos
+not ok 2 - baseline: premium com BLACK20 não acumula descontos
+  ---
+  duration_ms: 2.571843
+  type: 'test'
+  location: '/mnt/data/quickorder-manutencao/tests/baseline.test.mjs:9:1'
+  failureType: 'testCodeFailure'
+  error: |-
+    Expected values to be strictly deep-equal:
+    + actual - expected
+    
+      {
+        sucesso: true,
+    +   total: 82
+    -   total: 90
+      }
+    
+  code: 'ERR_ASSERTION'
+  name: 'AssertionError'
+  expected:
+    sucesso: true
+    total: 90
+  actual:
+    sucesso: true
+    total: 82
+  operator: 'deepStrictEqual'
+  stack: |-
+    TestContext.<anonymous> (file:///mnt/data/quickorder-manutencao/tests/baseline.test.mjs:10:10)
+    Test.runInAsyncScope (node:async_hooks:214:14)
+    Test.run (node:internal/test_runner/test:1047:25)
+    async Test.processPendingSubtests (node:internal/test_runner/test:744:7)
+  ...
+# Subtest: baseline: pedido vazio deve ser rejeitado sem registro
+not ok 3 - baseline: pedido vazio deve ser rejeitado sem registro
+  ---
+  duration_ms: 0.343245
+  type: 'test'
+  location: '/mnt/data/quickorder-manutencao/tests/baseline.test.mjs:12:1'
+  failureType: 'testCodeFailure'
+  error: 'Missing expected exception.'
+  code: 'ERR_ASSERTION'
+  name: 'AssertionError'
+  expected:
+  operator: 'throws'
+  stack: |-
+    TestContext.<anonymous> (file:///mnt/data/quickorder-manutencao/tests/baseline.test.mjs:13:10)
+    Test.runInAsyncScope (node:async_hooks:214:14)
+    Test.run (node:internal/test_runner/test:1047:25)
+    async Test.processPendingSubtests (node:internal/test_runner/test:744:7)
+  ...
+# Subtest: baseline: preço zero deve ser rejeitado sem registro
+not ok 4 - baseline: preço zero deve ser rejeitado sem registro
+  ---
+  duration_ms: 0.228523
+  type: 'test'
+  location: '/mnt/data/quickorder-manutencao/tests/baseline.test.mjs:16:1'
+  failureType: 'testCodeFailure'
+  error: 'Missing expected exception.'
+  code: 'ERR_ASSERTION'
+  name: 'AssertionError'
+  expected:
+  operator: 'throws'
+  stack: |-
+    TestContext.<anonymous> (file:///mnt/data/quickorder-manutencao/tests/baseline.test.mjs:17:10)
+    Test.runInAsyncScope (node:async_hooks:214:14)
+    Test.run (node:internal/test_runner/test:1047:25)
+    async Test.processPendingSubtests (node:internal/test_runner/test:744:7)
+  ...
+1..4
+# tests 4
+# suites 0
+# pass 1
+# fail 3
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 68.268543
+EXIT=1
