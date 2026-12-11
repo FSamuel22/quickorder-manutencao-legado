@@ -1,0 +1,71 @@
+TAP version 13
+# Subtest: pedido comum válido: subtotal 100 + frete 10 = 110
+ok 1 - pedido comum válido: subtotal 100 + frete 10 = 110
+  ---
+  duration_ms: 2.6039
+  type: 'test'
+  ...
+# Subtest: cliente premium: desconto 10% e frete padrão
+ok 2 - cliente premium: desconto 10% e frete padrão
+  ---
+  duration_ms: 0.188252
+  type: 'test'
+  ...
+# Subtest: cupom BLACK20: desconto 20% e frete padrão
+ok 3 - cupom BLACK20: desconto 20% e frete padrão
+  ---
+  duration_ms: 0.154562
+  type: 'test'
+  ...
+# Subtest: premium e BLACK20: somente o maior desconto
+ok 4 - premium e BLACK20: somente o maior desconto
+  ---
+  duration_ms: 0.266531
+  type: 'test'
+  ...
+# Subtest: pedido vazio: erro e nenhum registro
+ok 5 - pedido vazio: erro e nenhum registro
+  ---
+  duration_ms: 0.865138
+  type: 'test'
+  ...
+# Subtest: preço inválido: erro e nenhum registro
+ok 6 - preço inválido: erro e nenhum registro
+  ---
+  duration_ms: 0.312419
+  type: 'test'
+  ...
+# Subtest: quantidade inválida: erro e nenhum registro
+ok 7 - quantidade inválida: erro e nenhum registro
+  ---
+  duration_ms: 0.184867
+  type: 'test'
+  ...
+# Subtest: frete expresso: 20 + 25 = 45
+ok 8 - frete expresso: 20 + 25 = 45
+  ---
+  duration_ms: 0.17282
+  type: 'test'
+  ...
+# Subtest: total arredondado para duas casas
+ok 9 - total arredondado para duas casas
+  ---
+  duration_ms: 0.350927
+  type: 'test'
+  ...
+# Subtest: listagem não expõe estado interno mutável
+ok 10 - listagem não expõe estado interno mutável
+  ---
+  duration_ms: 0.343356
+  type: 'test'
+  ...
+1..10
+# tests 10
+# suites 0
+# pass 10
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 65.101295
+EXIT=0
