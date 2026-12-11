@@ -1,0 +1,5 @@
+OBSERVAÇÃO SOBRE O AMBIENTE DE EXECUÇÃO
+
+O projeto foi configurado para Vitest 2.1.9, conforme o requisito da atividade. Durante a preparação neste ambiente, `npm install --no-audit --no-fund` não concluiu dentro do limite de execução, por indisponibilidade de acesso/tempo ao registro de pacotes. Portanto, não afirmamos que o Vitest foi executado aqui.
+
+Para produzir evidência verificável sem inventar uma execução, a versão original e a versão corrigida também foram exercitadas com o test runner nativo do Node.js 22.16.0 (`node --test`). A linha de base teve 1 aprovação e 3 falhas esperadas; após a manutenção, os 10 cenários executados passaram. Os testes Vitest estão no arquivo `tests/pedidos.test.js` e podem ser executados com `npm install` seguido de `npm test` em um ambiente com acesso ao npm.
